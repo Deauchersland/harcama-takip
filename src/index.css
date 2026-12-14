@@ -1,0 +1,54 @@
+:root { --ana: #0f766e; --ana-koyu: #134e4a; --zemin: #f1f5f4; --metin: #1e293b; --soluk: #64748b; --kenar: #e2e8f0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; color: var(--metin); background: var(--zemin); }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.sayfa { max-width: 1120px; margin: 0 auto; padding: 32px 20px 24px; }
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: 30px; color: var(--ana-koyu); letter-spacing: -0.5px; }
+h2 { margin: 0 0 14px; font-size: 17px; }
+.alt { margin: 4px 0 0; color: var(--soluk); }
+select, input { font: inherit; padding: 9px 11px; border: 1px solid var(--kenar); border-radius: 10px; background: #fff; color: var(--metin); }
+input:focus, select:focus { outline: 2px solid #99d5cf; border-color: var(--ana); }
+.kart { background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 1px 2px rgba(15,23,42,.05), 0 4px 16px rgba(15,23,42,.05); }
+.ozet { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 16px; }
+.ozet-kart { display: flex; flex-direction: column; gap: 6px; }
+.ozet-kart span { color: var(--soluk); font-size: 14px; }
+.ozet-kart strong { font-size: 26px; }
+.ozet-kart strong em { font-size: 14px; font-style: normal; color: var(--soluk); font-weight: 500; }
+.ozet-kart small { color: var(--soluk); }
+.vurgu { background: var(--ana); color: #fff; }
+.vurgu span, .vurgu small { color: #ccfbf1; }
+.ilerleme { height: 8px; background: #e2e8f0; border-radius: 99px; overflow: hidden; }
+.ilerleme div { height: 100%; background: var(--ana); border-radius: 99px; transition: width .3s; }
+.ilerleme div.kritik { background: #dc2626; }
+.butce { font-size: 13px; color: var(--soluk); }
+.butce input { width: 90px; padding: 4px 8px; }
+.izgara { display: grid; grid-template-columns: 380px 1fr; gap: 16px; align-items: start; }
+.sol { display: flex; flex-direction: column; gap: 16px; }
+.form label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--soluk); margin-bottom: 12px; }
+.form input { width: 100%; }
+.satir { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.kategori-secim { display: flex; flex-wrap: wrap; gap: 6px; }
+.cip { border: 1px solid var(--kenar); background: #fff; padding: 6px 10px; border-radius: 99px; cursor: pointer; font: inherit; font-size: 13px; color: var(--metin); }
+.cip.secili { background: var(--renk); border-color: var(--renk); color: #fff; }
+.ana-buton { width: 100%; padding: 11px; border: 0; border-radius: 10px; background: var(--ana); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.ana-buton:hover { background: var(--ana-koyu); }
+.hata { color: #dc2626; margin: 0 0 10px; font-size: 14px; }
+.bar-satir { display: grid; grid-template-columns: 120px 1fr 96px; align-items: center; gap: 10px; margin-bottom: 10px; font-size: 14px; }
+.bar { height: 10px; background: #f1f5f9; border-radius: 99px; overflow: hidden; }
+.bar div { height: 100%; border-radius: 99px; }
+.bar-deger { text-align: right; font-variant-numeric: tabular-nums; }
+.liste-baslik { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.liste-baslik h2 { margin: 0; }
+.liste ul { list-style: none; margin: 0; padding: 0; }
+.liste li { display: grid; grid-template-columns: 128px 1fr auto auto; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--kenar); }
+.liste li:last-child { border-bottom: 0; }
+.rozet { color: #fff; font-size: 12px; padding: 4px 10px; border-radius: 99px; justify-self: start; white-space: nowrap; }
+.bilgi { display: flex; flex-direction: column; }
+.bilgi small { color: var(--soluk); }
+.tutar { font-weight: 600; font-variant-numeric: tabular-nums; }
+.sil { border: 0; background: transparent; color: #94a3b8; cursor: pointer; font-size: 15px; padding: 4px 6px; border-radius: 6px; }
+.sil:hover { background: #fee2e2; color: #dc2626; }
+.bos { color: var(--soluk); }
+footer { margin-top: 24px; text-align: center; color: var(--soluk); font-size: 13px; }
+@media (max-width: 860px) { .ozet, .izgara { grid-template-columns: 1fr; } .liste li { grid-template-columns: 1fr auto auto; } .rozet { grid-column: 1 / -1; } }
